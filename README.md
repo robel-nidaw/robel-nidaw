@@ -1,5 +1,10 @@
 <div align="center">
 
+<!-- Banner Image -->
+<img src="banner.jpeg" alt="Robel Nidaw Banner" width="100%" />
+
+<br/>
+
 # Hi there, I'm Robel Nidaw 👋
 ### AI Engineer & Automation Builder | Full-Stack Developer | Software Engineering Student
 
@@ -28,7 +33,7 @@
 
 ### 🛠️ Tech Stack & Tools
 
-**AI & Workflow Automation:**
+**🤖 AI & Workflow Automation:**
 ![n8n](https://img.shields.io/badge/n8n-111111?style=for-the-badge&logo=n8n&logoColor=FF6D5A)
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini_API-111111?style=for-the-badge&logo=googlegemini&logoColor=00BFFF)
 ![Webhooks](https://img.shields.io/badge/Webhooks-111111?style=for-the-badge&logo=webhook&logoColor=FFD700)
@@ -36,16 +41,31 @@
 ![JSON](https://img.shields.io/badge/JSON-111111?style=for-the-badge&logo=json&logoColor=FFD700)
 ![Telegram Bots](https://img.shields.io/badge/Telegram_Bots-111111?style=for-the-badge&logo=telegram&logoColor=00BFFF)
 
-**Programming & Web:**
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=FFD700)
-![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=FFD700)
-![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=FFD700)
-![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=00BFFF)
+**🎨 Frontend Web Development:**
+![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-111111?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
 
-**Databases & Version Control:**
-![MySQL](https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=00BFFF)
-![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=FFD700)
-![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=ffffff)
+**⚙️ Backend Web Development:**
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Express.js](https://img.shields.io/badge/Express.js-111111?style=for-the-badge&logo=express&logoColor=FFFFFF)
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB)
+![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi&logoColor=009688)
+
+**🗄️ Databases & Storage:**
+![MySQL](https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![MongoDB](https://img.shields.io/badge/MongoDB-111111?style=for-the-badge&logo=mongodb&logoColor=47A248)
+
+**🛠️ DevOps, Version Control & Tools:**
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![Postman](https://img.shields.io/badge/Postman-111111?style=for-the-badge&logo=postman&logoColor=FF6C37)
+![VS Code](https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=FCC624)
 
 ---
 
