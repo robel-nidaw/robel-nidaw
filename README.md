@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner Image -->
-<img src="banner.jpeg" alt="Robel Nidaw Banner" width="100%" />
+<img src="banner(1).jpeg" alt="Robel Nidaw Banner" width="100%" />
 
 <br/>
 
